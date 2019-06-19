@@ -22,13 +22,20 @@ goals:
     * metal?
     * directx?
 
+* more features
+    * simple "just write pixels" api  
+        fast 'write pixel' macros that write to mapped gl buffer or whatever, or maybe a lisp array that gets copied on page flip?
+    * simple (glut-level) menu system?  
+        (m)sdf font (user replaceable for wider char-set if needed, or maybe runtime generated from ttf?)
+
 * better input handling
     * tablets
     * touchpads
     * joysticks/gamepads?
     * internationalization?
     * input methods?
-  
+
 * refactoring
-    * separate packages for FFI bindings so they can be used by other projects  
-        autogenerate FFI where possible?
+    * separate packages for FFI bindings so they can be used by other projects
+        * autogenerate FFI where possible?
+        * more complete FFI bindings, even for things glop2 doesn't need
