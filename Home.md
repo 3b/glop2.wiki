@@ -14,11 +14,11 @@ goals:
 * interaction with host
     * compositors
     * hiDPI stuff
-    * refresh rate, etc queries
+    * monitor count, layout, refresh rate, etc queries
     * high-res clock/timing?
 
 * more rendering APIs
-    * opengl
+    * opengl (+ better support for multiple contexts)
     * vulkan
     * gles
     * "just let me write values into a buffer"
