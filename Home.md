@@ -16,6 +16,8 @@ goals:
     * hiDPI stuff
     * monitor count, layout, refresh rate, etc queries
     * high-res clock/timing?
+    * better access to OS structures/handles/etc for passing to other FFI libs
+    * VR APIs? (not sure if anything specific is needed here, aside from maybe access to os-level objects?)
 
 * more rendering APIs
     * opengl (+ better support for multiple contexts)
@@ -41,7 +43,16 @@ goals:
     * internationalization?
     * input methods?
 
+* better control of which features are built/loaded  
+    for example on linux, picking X vs DRM, glx vs egl, etc
+
 * refactoring
     * separate packages for FFI bindings so they can be used by other projects
         * autogenerate FFI where possible?
         * more complete FFI bindings, even for things glop2 doesn't need
+
+* other libs to look at for ideas:
+   * potential users  
+    bodge, first-light, trial, mcclim
+   * non-lisp libs  
+    sdl2, glfw, glfm, imgui, nanogui, glut
