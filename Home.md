@@ -14,6 +14,7 @@ goals:
 * interaction with host
     * compositors
     * hiDPI stuff
+    * refresh rate, etc queries
 
 * more rendering APIs
     * opengl
