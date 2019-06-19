@@ -15,6 +15,7 @@ goals:
     * compositors
     * hiDPI stuff
     * refresh rate, etc queries
+    * high-res clock/timing?
 
 * more rendering APIs
     * opengl
