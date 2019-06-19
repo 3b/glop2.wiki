@@ -1,14 +1,15 @@
 goals:
 
 * more host APIs
-    * X/xlib
-    * X/xcb?
+    * X
+        * xlib
+        * xcb?
+        * direct x protocol without ffi to xlib/xcb?
     * windows
     * linux drm
     * OSX
     * android?
     * wayland?
-    * direct x protocol without ffi to xlib/xcb?
 
 * interaction with host
     * compositors
@@ -31,6 +32,9 @@ goals:
 * better input handling
     * tablets
     * touchpads
+    * hotplug
+    * (x.org) Xinput2 stuff?
+    * (ms) Xinput stuff?
     * joysticks/gamepads?
     * internationalization?
     * input methods?
