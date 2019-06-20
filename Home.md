@@ -24,6 +24,7 @@ goals:
     * vulkan
     * gles
     * "just let me write values into a buffer"
+    * openvg?
     * metal?
     * directx?
 
