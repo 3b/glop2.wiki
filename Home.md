@@ -57,3 +57,7 @@ goals:
     bodge, first-light, trial, mcclim
    * non-lisp libs  
     sdl2, glfw, glfm, imgui, nanogui, glut
+   * potential things to use
+    cl-egl, cl-wayland, cl-drm, cl-gbm, cl-xkb
+   * misc
+    ulubis
