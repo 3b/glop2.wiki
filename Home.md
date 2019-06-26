@@ -29,6 +29,8 @@ goals:
     * directx?
 
 * more features
+    * 'loopback'/'nested' backend  
+        run under another glop app, host provides a texture and sends input events to nested app
     * simple "just write pixels" api  
         fast 'write pixel' macros that write to mapped gl buffer or whatever, or maybe a lisp array that gets copied on page flip?
     * simple (glut-level) menu system?  
@@ -57,7 +59,7 @@ goals:
     bodge, first-light, trial, mcclim
    * non-lisp libs  
     sdl2, glfw, glfm, imgui, nanogui, glut
-   * potential things to use
+   * potential things to use  
     cl-egl, cl-wayland, cl-drm, cl-gbm, cl-xkb
-   * misc
+   * misc  
     ulubis
