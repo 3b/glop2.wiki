@@ -63,3 +63,9 @@ goals:
     cl-egl, cl-wayland, cl-drm, cl-gbm, cl-xkb
    * misc  
     ulubis
+
+* things to layer on top of it
+    * immediate mode GUI lib  
+    probably mostly independent project, but add hooks to integrate easily
+    * mcclim backend
+    * CAPI-like API
