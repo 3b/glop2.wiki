@@ -69,3 +69,4 @@ goals:
     probably mostly independent project, but add hooks to integrate easily
     * mcclim backend
     * CAPI-like API
+    * something like [graphics.h](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1126/materials/cppdoc/graphics.html)
