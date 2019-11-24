@@ -70,3 +70,4 @@ goals:
     * mcclim backend
     * CAPI-like API
     * something like [graphics.h](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1126/materials/cppdoc/graphics.html) or [BGI](https://en.wikipedia.org/wiki/Borland_Graphics_Interface)
+    * graphical 'terminal emulation' lib (more like [bearlibterm](http://foo.wyrd.name/en:bearlibterminal) than actual terminal emulator, but hook 3bst up to it also)
