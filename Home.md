@@ -18,6 +18,7 @@ goals:
     * high-res clock/timing?
     * better access to OS structures/handles/etc for passing to other FFI libs
     * VR APIs? (not sure if anything specific is needed here, aside from maybe access to os-level objects?)
+    * option to wait on user objects (FDs or whatever platform uses) while waiting for window system events
 
 * more rendering APIs
     * opengl (+ better support for multiple contexts)
